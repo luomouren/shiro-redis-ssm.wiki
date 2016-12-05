@@ -4,4 +4,5 @@ shiro-redis-springmvc-spring-mybatis本项目来源 https://github.com/baichengz
 本项目是基于原项目所做修改（纯学习~）
 1.将功能模块中.ftl中js/css引用移出到公共.ftl中；
 2.修改系统中按钮样式，采用font-awesome图标；
-3.ing...
+3.allocation.jsp换成allocation.ftl,前台统一用ftl；
+4.ing...
