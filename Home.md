@@ -8,4 +8,4 @@
 
 3.allocation.jsp换成allocation.ftl,前台统一用ftl；
 
-4.ing...
+4.分支branch-master（在baichengzhou项目基础上修改1.2.3）、branch-amazeUi（采用amazeUi样式）
